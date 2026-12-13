@@ -1,0 +1,15 @@
+C:\Users\damir\Documents\Lab08-Meshcherov\bin\Debug\net10.0\Lab08-Meshcherov.exe
+C:\Users\damir\Documents\Lab08-Meshcherov\bin\Debug\net10.0\Lab08-Meshcherov.deps.json
+C:\Users\damir\Documents\Lab08-Meshcherov\bin\Debug\net10.0\Lab08-Meshcherov.runtimeconfig.json
+C:\Users\damir\Documents\Lab08-Meshcherov\bin\Debug\net10.0\Lab08-Meshcherov.dll
+C:\Users\damir\Documents\Lab08-Meshcherov\bin\Debug\net10.0\Lab08-Meshcherov.pdb
+C:\Users\damir\Documents\Lab08-Meshcherov\obj\Debug\net10.0\Lab08-Meshcherov.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\damir\Documents\Lab08-Meshcherov\obj\Debug\net10.0\Lab08-Meshcherov.AssemblyInfoInputs.cache
+C:\Users\damir\Documents\Lab08-Meshcherov\obj\Debug\net10.0\Lab08-Meshcherov.AssemblyInfo.cs
+C:\Users\damir\Documents\Lab08-Meshcherov\obj\Debug\net10.0\Lab08-Meshcherov.csproj.CoreCompileInputs.cache
+C:\Users\damir\Documents\Lab08-Meshcherov\obj\Debug\net10.0\Lab08-Meshcherov.sourcelink.json
+C:\Users\damir\Documents\Lab08-Meshcherov\obj\Debug\net10.0\Lab08-Meshcherov.dll
+C:\Users\damir\Documents\Lab08-Meshcherov\obj\Debug\net10.0\refint\Lab08-Meshcherov.dll
+C:\Users\damir\Documents\Lab08-Meshcherov\obj\Debug\net10.0\Lab08-Meshcherov.pdb
+C:\Users\damir\Documents\Lab08-Meshcherov\obj\Debug\net10.0\Lab08-Meshcherov.genruntimeconfig.cache
+C:\Users\damir\Documents\Lab08-Meshcherov\obj\Debug\net10.0\ref\Lab08-Meshcherov.dll
